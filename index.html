@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXO Bag Store | from. EXO PLANET</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <div class="logo-container">
+            <img src="https://z-cdn-media.chatglm.cn/files/8893f0f2-d48a-40f4-b8db-ef77859b6388.jpg?auth_key=1879713883-ef66ad5884a846678c756d4ce70b2524-0-7ac9147f15ba35c0d5eeffac02df773e" alt="EXO Logo">
+            <div class="logo-text">
+                <h1>EXO</h1>
+                <p>from. EXO PLANET</p>
+            </div>
+        </div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#products">Produk</a>
+            <a href="#">Kontak</a>
+        </nav>
+        <div class="nav-icons">
+            <i class="fas fa-shopping-bag" id="open-cart-btn">
+                <span id="cart-count">0</span>
+            </i>
+            <button class="btn-login" id="open-login-btn"><i class="fas fa-user"></i> Masuk</button>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div>
+            <h2>ELEVATE YOUR STYLE</h2>
+            <p>Koleksi Tas Premium & Custom dari EXO Planet</p>
+            <a href="#products" class="hero-btn">Belanja Sekarang</a>
+        </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <div class="container" id="products">
+        <div class="section-title">
+            <h2>Koleksi Tas Kami</h2>
+            <p>Harga mulai dari Rp 300.000</p>
+        </div>
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-category="Semua">Semua</button>
+            <button class="filter-btn" data-category="Selempang">Selempang</button>
+            <button class="filter-btn" data-category="Ransel">Ransel</button>
+            <button class="filter-btn" data-category="Kulit">Kulit</button>
+            <button class="filter-btn" data-category="Branded">Branded</button>
+            <button class="filter-btn" data-category="Custom">Custom</button>
+        </div>
+
+        <div class="product-grid" id="product-list">
+            <!-- Rendered by JS -->
+        </div>
+    </div>
+
+    <!-- LOGIN MODAL -->
+    <div class="modal-overlay" id="login-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Masuk Akun</h2>
+                <i class="fas fa-times close-btn" id="close-login-btn"></i>
+            </div>
+            <form class="login-form" id="login-form">
+                <div class="input-group">
+                    <label>Email</label>
+                    <input type="email" placeholder="contoh@exo.com" required>
+                </div>
+                <div class="input-group">
+                    <label>Kata Sandi</label>
+                    <input type="password" placeholder="Masukkan kata sandi" required>
+                </div>
+                <button type="submit" class="btn-submit">MASUK</button>
+                <p style="text-align: center; margin-top: 15px; font-size: 13px; color: #777;">Belum punya akun? <a href="#" style="color: #d4af37;">Daftar di sini</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- CART MODAL -->
+    <div class="modal-overlay" id="cart-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Keranjang Belanja</h2>
+                <i class="fas fa-times close-btn" id="close-cart-btn"></i>
+            </div>
+            <div id="cart-items">
+                <!-- Rendered by JS -->
+            </div>
+            <div class="cart-total" id="cart-total-section" style="display: none;">
+                <h3>Total: <span id="cart-total-price">Rp 0</span></h3>
+                <button class="btn-checkout" id="btn-checkout">CHECKOUT (COD / Transfer)</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div class="toast" id="toast">Produk ditambahkan ke keranjang!</div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2024 EXO Bag Store. from. EXO PLANET. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
